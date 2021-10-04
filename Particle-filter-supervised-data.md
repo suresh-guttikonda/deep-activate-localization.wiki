@@ -3,7 +3,7 @@
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u supervised_data.py \
-         --filename=./pfnet_data/train/Rs0_floor0.tfrecord \
+         --filename=./Rs_data/train/Rs0_floor0.tfrecord \
          --scene_id='Rs' \
          --agent='avoid_agent' \
          --num_records=5 \
@@ -19,7 +19,7 @@
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u display_pfnet_data.py \
          --root_dir=./run1 \
          --pfnet_loadpath='' \
-         --tfrecordpath=./pfnet_data \
+         --tfrecordpath=./Rs_data \
          --obs_mode='rgb-depth' \
          --num_train_samples=5 \
          --batch_size=1 \
