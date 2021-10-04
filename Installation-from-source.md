@@ -67,11 +67,13 @@
       <root_folder>$ cd agents
       <root_folder>/agents$ pip3 install -e .
    ```
-10. Get the Active Localization code + pretrained checkpoints
+
+#### Test pretrained particle filter with random agent behavior:
+1. Get the Active Localization code + pretrained checkpoints
    ```
       <root_folder>$ git clone https://github.com/suresh-guttikonda/deep-activate-localization.git --recursive
    ```
-11. Test pretrained particle filter + igibson environment with random agent, result will be stored to test_output directory.
+2. Test pretrained particle filter + igibson environment with random agent, result will be stored to test_output directory.
    ```
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u test_pfnet.py \
          --pfnet_loadpath=./pfnetwork/checkpoints/pfnet_igibson_data/checkpoint_63_0.136/pfnet_checkpoint \
@@ -93,4 +95,3 @@
          --device_idx=0 \
          --seed=15
    ```
-11. 
