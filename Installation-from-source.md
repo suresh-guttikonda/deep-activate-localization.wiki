@@ -68,7 +68,7 @@
       <root_folder>/agents$ pip3 install -e .
    ```
 
-#### Test pretrained particle filter with random agent behavior:
+#### Test pretrained particle filter:
 1. Get the Active Localization code + pretrained checkpoints
    ```
       <root_folder>$ git clone https://github.com/suresh-guttikonda/deep-activate-localization.git --recursive
