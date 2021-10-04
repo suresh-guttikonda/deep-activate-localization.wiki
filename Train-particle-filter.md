@@ -27,3 +27,26 @@
          --multiple_gpus=false \
          --seed=42
     ```
+
+#### Steps to train pfnet for House3d
+1. Train particle filter for house3d data as follows.
+   ```
+      <root_folder>$ cd deep-activate-localization/src/rl_agents/pfnetwork
+      <root_folder>/deep-activate-localization/src/rl_agents$ python -u train.py \
+         --logpath='rgb_depth' \
+         --trainfiles './house3d_data/train/train-001.tfrecords' \
+         --evalfiles './house3d_data/eval/valid.tfrecords' \
+         --num_train_samples=7500 \
+         --num_eval_samples=816 \
+         --obs_mode='rgb-depth' \
+         --init_particles_distr='tracking' \
+         --init_particles_std '0.15' '0.523599' \
+         --trajlen=24 \
+         --num_particles=30 \
+         --transition_std '0.' '0.' \
+         --resample=false \
+         --batch_size=6 \
+         --learningrate=1e-4 \
+         --epochs=100 \
+         --gpu_num=1 \
+         --seed=42
