@@ -14,7 +14,7 @@
          --init_env_pfnet=False \
          --seed=90
     ```
-2. Visualize collected data: a sample rgb/depth image and robot's trajectory.
+2. Visualize collected data: a sample rgb/depth image and robot's trajectory *.png will be saved.
    ```
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u display_pfnet_data.py \
          --root_dir=./run1 \
