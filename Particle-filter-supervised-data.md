@@ -37,3 +37,6 @@
          --device_idx=0 \
          --seed=42
     ```
+
+#### Hourse3d supervised data
+1. download data directly from official repository [refer](https://github.com/AdaCompNUS/pfnet#dataset)
