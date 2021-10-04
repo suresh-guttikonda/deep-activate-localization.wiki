@@ -16,6 +16,7 @@
     ```
 2. Visualize collected data: a sample rgb/depth image and robot's trajectory *.png will be saved.
    ```
+      <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u display_pfnet_data.py \
          --root_dir=./run1 \
          --pfnet_loadpath='' \
@@ -40,3 +41,19 @@
 
 #### Hourse3d supervised data
 1. download data directly from official repository [refer](https://github.com/AdaCompNUS/pfnet#dataset)
+2. Visualize data: a sample rgb/depth image and robot's trajectory *.png will be saved.
+   ```
+      <root_folder>$ cd deep-activate-localization/src/rl_agents/pfnetwork
+      <root_folder>/deep-activate-localization/src/rl_agents/pfnetwork$ python -u display_data.py \
+         --testfiles './house3d_data/eval/valid.tfrecords' \
+         --obs_mode='rgb-depth' \
+         --init_particles_distr='tracking' \
+         --init_particles_std '0.15' '0.523599' \
+         --trajlen=24 \
+         --num_particles=30 \
+         --transition_std '0.' '0.' \
+         --resample=false \
+         --batch_size=8 \
+         --gpu_num=0 \
+         --seed=42
+    ```
