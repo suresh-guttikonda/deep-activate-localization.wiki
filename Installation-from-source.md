@@ -1,4 +1,4 @@
-#### Steps to setup project:
+#### Steps to setup project
 0. Install required Nvidia Driver + CUDA + CUDNN for the system. Also refer igibson documentation for system requirements [link](http://svl.stanford.edu/igibson/docs/installation.html).
 1. Install virtual environment/package management platform like anaconda/[miniconda](https://docs.conda.io/en/latest/miniconda.html) or python virtualenv. Following assumes anaconda is installed.
 2. Create conda environment
@@ -68,7 +68,7 @@
       <root_folder>/agents$ pip3 install -e .
    ```
 
-#### Test pretrained particle filter:
+#### Test pretrained particle filter
 1. Get the Active Localization code + pretrained checkpoints
    ```
       <root_folder>$ git clone https://github.com/suresh-guttikonda/deep-activate-localization.git --recursive
