@@ -1,5 +1,5 @@
 #### Steps to train sac agent + pretrained pfnet
-1. Train SAC agent with pretrained particle filter for igibson environment (for global localization). Refer section [steps-to-train-pfnet-for-igibson](../Train-particle-filter#steps-to-train-pfnet-for-igibson)
+1. Train SAC agent with pretrained particle filter for igibson environment (for global localization). Refer section [steps-to-train-pfnet-for-igibson](https://github.com/suresh-guttikonda/deep-activate-localization/wiki/Train-particle-filter#steps-to-train-pfnet-for-igibson)
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u train_eval.py \
