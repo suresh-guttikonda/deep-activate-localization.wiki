@@ -1,5 +1,5 @@
 #### Steps to train pfnet for iGibson
-1. Once required train, eval and test data is collected, train particle filter for igibson data as follows. Refer [igibson-supervised-data](../Particle-filter-supervised-data#igibson-supervised-data)
+1. Once required train, eval and test data is collected, train particle filter for igibson data as follows. Refer section [igibson-supervised-data](../Particle-filter-supervised-data#igibson-supervised-data)
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u train_pfnet.py \
@@ -53,7 +53,7 @@
     ```
 
 #### Steps to train pfnet for House3d
-1. Train particle filter for house3d data as follows. Refer [hourse3d-supervised-data](../Particle-filter-supervised-data#hourse3d-supervised-data)
+1. Train particle filter for house3d data as follows. Refer section [hourse3d-supervised-data](../Particle-filter-supervised-data#hourse3d-supervised-data)
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents/pfnetwork
       <root_folder>/deep-activate-localization/src/rl_agents/pfnetwork$ python -u train.py \
