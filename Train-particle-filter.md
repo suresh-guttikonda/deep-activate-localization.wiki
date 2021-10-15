@@ -1,5 +1,5 @@
 #### Steps to train pfnet for iGibson
-1. Once required train, eval and test data is collected, train particle filter for igibson data as follows. Refer section [igibson-supervised-data](https://github.com/suresh-guttikonda/deep-activate-localization/wiki/Particle-filter-supervised-data#igibson-supervised-data)
+1. Once required train, eval and test data is collected, train particle filter for igibson data as follows. Refer section [igibson-supervised-data](../wiki/Particle-filter-supervised-data#igibson-supervised-data)
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u train_pfnet.py \
