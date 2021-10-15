@@ -53,7 +53,7 @@
     ```
 
 #### Steps to train pfnet for House3d
-1. Train particle filter for house3d data as follows. Refer section [hourse3d-supervised-data](https://github.com/suresh-guttikonda/deep-activate-localization/wiki/Particle-filter-supervised-data#hourse3d-supervised-data)
+1. Train particle filter for house3d data as follows. Refer section [hourse3d-supervised-data](../wiki/Particle-filter-supervised-data#hourse3d-supervised-data)
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents/pfnetwork
       <root_folder>/deep-activate-localization/src/rl_agents/pfnetwork$ python -u train.py \
