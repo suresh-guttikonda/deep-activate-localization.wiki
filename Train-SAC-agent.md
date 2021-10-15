@@ -48,7 +48,7 @@
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u test_rl_agent.py \
-         --root_dir=train_rl_uniform \
+         --root_dir=checkpoints/train_rl_uniform_2.0_box_50 \
          --num_eval_episodes=10 \
          --use_tf_functions=False \
          --agent='sac_agent' \
