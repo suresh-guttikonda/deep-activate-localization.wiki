@@ -2,6 +2,7 @@
 1. Collect train data using obstacle avoidance agent. Note: for training episode length of 25 steps (as hack we use 25*6=150, same action is repeated 6 times) is enough, so change max_step & max_collisions_allowed accordingly in input config_file.
    ```
       <root_folder>$ cd deep-activate-localization/src/rl_agents
+      <root_folder>$ mkdir -p ./Rs_data/train
       <root_folder>/deep-activate-localization/src/rl_agents$ python -u supervised_data.py \
          --filename=./Rs_data/train/Rs0_floor0.tfrecord \
          --scene_id='Rs' \
